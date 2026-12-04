@@ -5,6 +5,8 @@ export default defineConfig({
     name: "brighton-taxi",
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-04",
+    domains: ["www.brightontaxi.westerncarsbrighton.co.uk"],
+    workersDev: true,
     assets: {
       htmlHandling: "none",
       notFoundHandling: "none",
